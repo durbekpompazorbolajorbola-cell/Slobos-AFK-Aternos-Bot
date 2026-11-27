@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "RodnikSMP-1syA.aternos.me",
+    "ip": "RodnikSMP1.aternos.me:35787",
     "port": 35787,
     "version": "1.21.11",
     "try-creative": false
